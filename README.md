@@ -63,6 +63,10 @@ Run:
 
 ```bash
 python3 tests/validate_repository.py
+python3 tests/validate_contact.py
+python3 -m unittest discover -s tests -v
 ```
 
 The repository validator checks the reference example's A/F/E identifiers, evidence references, canonical/page relationship, WARP map, JSON-LD parity, and selected negative controls. It does not certify factual truth, semantic diversity beyond machine-checkable duplication, platform recognition, ranking impact, or retrieval-performance claims.
+
+The [optional Contact reference example](EXAMPLES/contact.html) shows two answers sharing one visible email route. Its separate offline check verifies the answer and contact identifiers, link destination, WARP map and publisher's Schema.org `ContactPoint`. The regression suite exercises valid routes and rejects broken or conflicting references.
