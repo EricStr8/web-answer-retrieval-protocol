@@ -194,3 +194,15 @@ A validator cannot establish factual truth, authority, ranking, platform adoptio
 WARP is a publisher-side experimental architecture. F nodes describe information needs a publisher has prepared to resolve; they are not assertions about undisclosed system behavior.
 
 Token efficiency, retrieval efficiency, latency reduction, and energy reduction remain testable design hypotheses. Publishers SHOULD use bounded language unless measured evidence from a consuming system exists.
+
+
+## Optional Markdown representation (7.1)
+
+WARP 7.1 adds an optional [Markdown representation](https://ericstrate.com/warp.md). The HTML page remains canonical. Retain the approved answer, material conditions, all evidence links and the parent of each follow-up. Shared answers can be referenced once. Public contact routes do not authorize action.
+
+- Serve UTF-8 text/markdown from a stable alternate URL. Advertise it with rel="alternate" and type="text/markdown". Link back to the canonical HTML page.
+- If negotiating formats, honor Accept quality weights, prefer HTML on ties, and separate caches with Vary: Accept. An explicit alternate URL should remain available.
+- Group each primary answer under a heading. Use subordinate headings for distinct follow-ups. Link to canonical HTML fragments using absolute URLs. Resolve aliases to the same approved content. Include every evidence target, even when two passages support one answer.
+- Preserve dates, currencies, qualifiers, limitations and attribution. When evidence repeats the answer, a link can replace the repeated text. Keep Schema.org JSON-LD separate from the WARP map.
+- Only serve material authorized for public distribution. Regenerate from the same source revision. Withhold unverifiable answers. Ordinary reading copies without mapped evidence do not establish WARP conformance.
+- Test linked fragments, answer equivalence, cache isolation and exclusion of nonpublic content. Token measurements should identify the tokenizer and documents compared. They do not establish citation or ranking impact.
