@@ -2,6 +2,10 @@
 
 Founder and original proposer: Eric Strate. Original live test bed and canonical specification: https://ericstrate.com/warp/
 
+## WARP 7.1 — December 17, 2026
+
+WARP 7.1 adds an optional [Markdown representation](https://ericstrate.com/warp.md). The HTML page remains canonical. Retain the approved answer, material conditions, all evidence links and the parent of each follow-up. Shared answers can be referenced once. Public contact routes do not authorize action.
+
 ## WARP 7.0 — December 17, 2026
 
 Public version numbering resumes with this release. WARP 7.0 makes visual identifiers and panels optional. Readers must be able to find the answer and verify its evidence in ordinary HTML. Preserve stable fragments across redesigns. A Markdown representation should link to the same passages and carry the same conditions as the page.
