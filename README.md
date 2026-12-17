@@ -6,6 +6,10 @@ Status: Proposed and experimental publishing protocol
 
 **Canonical specification and original live test bed: [EricStrate.com](https://ericstrate.com/warp/)**
 
+## WARP 7.1
+
+WARP 7.1 adds an optional [Markdown representation](https://ericstrate.com/warp.md). The HTML page remains canonical. Retain the approved answer, material conditions, all evidence links and the parent of each follow-up. Shared answers can be referenced once. Public contact routes do not authorize action.
+
 ## Architecture
 
 WARP organizes publisher-authored answers for selective retrieval using three encoded layers:
