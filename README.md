@@ -35,7 +35,7 @@ WARP Core remains **A → F → E**. The experimental, optional **C (Contact)** 
 - Keep `spec` and `page` distinct in the WARP map: `spec` identifies the canonical WARP specification, while `page` identifies the canonical URL of the implementation being described.
 - Validate HTML, WARP JSON, and JSON-LD together. WARP recognizes Core, Semantic, and Interactive conformance profiles.
 
-The recommended visual profile remains deliberately quiet: small, link-colored A markers such as `[a1]`, no decorative pill or background, and progressively disclosed F nodes inside the A panel. Presentation remains non-normative.
+WARP 7.0 makes visual identifiers and panels optional. Readers must be able to find the answer and verify its evidence in ordinary HTML. Preserve stable fragments across redesigns. A Markdown representation should link to the same passages and carry the same conditions as the page. See the [interactive demonstration](https://ericstrate.com/warp/).
 
 See [SPECIFICATION.md](SPECIFICATION.md), [SCHEMA.md](SCHEMA.md), and the [working example](EXAMPLES/basic.html). When adapting the example, replace its `example.com` URL and author information with your own.
 
