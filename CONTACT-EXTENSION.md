@@ -9,6 +9,12 @@ WARP Core remains **A → F → E** (Answer, optional publisher-modeled Fan-Out,
 
 The extension is publisher-agnostic. The example email below belongs to the EricStrate.com pilot, not to WARP implementers generally. Do not add C to informational answers solely to create sales prompts.
 
+## Standalone reference example
+
+In the [book repair example](EXAMPLES/contact.html), two answers share one visible email link. Open the file locally and follow the contact link under either answer. Each link and its answer's `data-warp-contact-ref` point to `#c1`. The contact element names both answers. The WARP map repeats that relationship, and the publisher's Schema.org `ContactPoint` mirrors the address. The example uses a fictional publisher and an example.com mailbox.
+
+Run `python3 tests/validate_contact.py` from the repository root to check the example offline. CI also runs the regression suite with `python3 -m unittest discover -s tests -v`. Tests cover email, international telephone and HTTPS links. Both machine-readable mirrors are included deliberately in this fixture. Contact remains optional for all existing WARP profiles. The checks establish publisher-side markup consistency. Mailbox ownership, delivery and AI platform adoption require independent evidence.
+
 ## Extension invariants
 
 - C **MAY** be included when contact is relevant to the intent of an A answer, such as service fit, pricing, hiring or support.

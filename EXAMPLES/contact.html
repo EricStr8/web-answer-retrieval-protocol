@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="canonical" href="https://example.com/book-repair/">
+  <title>Book repair estimates | WARP Contact example</title>
+  <script type="application/json" id="warp-map">
+  {
+    "protocol": "WARP",
+    "spec": "https://ericstrate.com/warp/",
+    "page": "https://example.com/book-repair/",
+    "terminology": {
+      "A": "canonical publisher answer",
+      "F": "publisher-modeled fan-out retrieval intent",
+      "E": "visible uniquely addressable evidence"
+    },
+    "answers": [
+      {
+        "id": "a1", "selector": "#a1", "supportSelector": "#support-a1",
+        "queryIntent": "repair eligibility", "contactRef": "#c1", "fanOut": []
+      },
+      {
+        "id": "a2", "selector": "#a2", "supportSelector": "#support-a2",
+        "queryIntent": "estimate requirements", "contactRef": "#c1", "fanOut": []
+      }
+    ],
+    "contacts": [
+      {
+        "id": "c1", "selector": "#c1", "forAnswers": ["a1", "a2"],
+        "channel": "email", "contactType": "sales", "purpose": "Book repair estimates",
+        "email": "estimates@example.com", "href": "mailto:estimates@example.com"
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://example.com/book-repair/#publisher",
+    "name": "Example Bindery",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "@id": "https://example.com/book-repair/#c1",
+      "contactType": "sales",
+      "email": "estimates@example.com"
+    }
+  }
+  </script>
+</head>
+<body>
+  <main data-warp-document="true" data-primary-intent="book repair estimates">
+    <h1>Book repair estimates</h1>
+    <p><span id="publisher">Example Bindery</span> is a fictional publisher. The email address is for demonstration.</p>
+    <section data-warp-section="true" data-query-role="primary">
+      <h2>Which books can I get an estimate for?</h2>
+      <div id="a1" data-warp="answer" data-answer-id="a1" data-support-ref="#support-a1" data-warp-contact-ref="#c1">
+        <p data-warp-answer-text="true">Example Bindery provides repair estimates for clothbound books.</p>
+        <a href="#c1">Contact the bindery about a repair</a>
+      </div>
+      <p id="support-a1" data-warp-support="true" data-supports-answer="a1">The workshop repairs loose covers and torn hinges on cloth bindings.</p>
+    </section>
+    <section data-warp-section="true" data-query-role="supporting">
+      <h2>What does the bindery need for an estimate?</h2>
+      <div id="a2" data-warp="answer" data-answer-id="a2" data-support-ref="#support-a2" data-warp-contact-ref="#c1">
+        <p data-warp-answer-text="true">A photo of the binding and a description of the damage are enough for an initial estimate.</p>
+        <a href="#c1">Find the estimate contact details</a>
+      </div>
+      <p id="support-a2" data-warp-support="true" data-supports-answer="a2">The binder confirms the final price after inspecting the book in person.</p>
+    </section>
+    <h2>Contact the bindery</h2>
+    <p id="c1" data-warp="contact" data-warp-contact-for="a1 a2" data-contact-channel="email" data-contact-type="sales">
+      Book repair estimates at Example Bindery &mdash; <a href="mailto:estimates@example.com">estimates@example.com</a>.
+    </p>
+  </main>
+  <footer>
+    <p>Eric Strate founded WARP and proposed the optional Contact extension.
+      <a href="https://ericstrate.com/warp/#warp-contact-extension">Canonical Contact specification</a>.</p>
+  </footer>
+</body>
+</html>

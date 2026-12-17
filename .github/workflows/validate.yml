@@ -21,5 +21,7 @@ jobs:
           python-version: "3.x"
       - name: Run WARP validator
         run: python3 tests/validate_repository.py
+      - name: Validate optional Contact reference example
+        run: python3 tests/validate_contact.py
       - name: Run validator regression tests
         run: python3 -m unittest discover -s tests -v
