@@ -142,7 +142,9 @@ An optional C MUST resolve to a unique visible element with an authorized public
 
 ## 8. Presentation
 
-WARP retains the low-visual-noise presentation profile introduced under WACP 5.0, before the protocol was renamed WARP in October 2026.
+WARP 7.0 makes visual identifiers and panels optional. Readers must be able to find the answer and verify its evidence in ordinary HTML. Preserve stable fragments across redesigns. A Markdown representation should link to the same passages and carry the same conditions as the page.
+
+When a fragment targets a collapsed answer, reveal its ancestors and the target. The optional demonstration uses the following presentation.
 
 Recommended:
 
